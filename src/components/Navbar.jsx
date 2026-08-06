@@ -1,34 +1,25 @@
-import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <nav className="bg-green-600">
+    <nav className="bg-blue-600 text-white shadow">
       <div className="max-w-6xl mx-auto flex justify-between items-center p-4">
-        <h1 className="text-white text-2xl font-bold">
-          BLOG APP
-        </h1>
+        <Link to="/" className="text-2xl font-bold">
+          Blog App
+        </Link>
 
         <div className="flex gap-6">
-          <NavLink
-            to="/"
-            className="text-white hover:text-gray-200"
-          >
+          <Link to="/" className="hover:text-gray-200">
             Home
-          </NavLink>
+          </Link>
 
-          <NavLink
-            to="/create"
-            className="text-white hover:text-gray-200"
-          >
+          <Link to="/create" className="hover:text-gray-200">
             Create Post
-          </NavLink>
+          </Link>
 
-          <NavLink
-            to="/bookmarks"
-            className="text-white hover:text-gray-200"
-          >
+          <Link to="/bookmarks" className="hover:text-gray-200">
             Bookmarks
-          </NavLink>
+          </Link>
         </div>
       </div>
     </nav>
